@@ -1,0 +1,14 @@
+{
+  "name": "cs-team-lab",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "CS 战队拼图 · 战力推演实验室：纯前端、可离线的 CS 战队经营沙盒",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
