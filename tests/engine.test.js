@@ -63,13 +63,13 @@ test("computeTeam: incomplete lineups return null", () => {
 test("computeTeam: Vitality preset golden snapshot", () => {
   const team = computeTeam(VITALITY.ids, true);
   assert.ok(team);
-  assert.equal(round1(team.overall), 87.8);
+  assert.equal(round1(team.overall), 88.0);
   assert.equal(team.price, 83);
   assert.equal(team.offCount, 0);
   assert.equal(team.sameTeam, 5);
   assert.equal(team.isPreset, true);
   const expected = {
-    firepower: 88.2, tactics: 89.2, utility: 82, clutch: 84.2, consistency: 86.6, chem: 83.8
+    firepower: 88.8, tactics: 89.2, utility: 82, clutch: 84.2, consistency: 86.6, chem: 83.8
   };
   assert.deepEqual(Object.keys(team.metrics).sort(), Object.keys(expected).sort());
   for (const [k, v] of Object.entries(team.metrics)) {
@@ -243,7 +243,7 @@ test("teamStrength: cached preset equals a fresh computeTeam", () => {
   const cached = teamStrength("Team Vitality");
   assert.ok(cached);
   assert.equal(cached.overall, computeTeam(VITALITY.ids, true).overall);
-  assert.equal(round1(cached.overall), 87.8);
+  assert.equal(round1(cached.overall), 88.0);
 });
 
 test("helpers: clamp, avg, round1 behave as expected", () => {

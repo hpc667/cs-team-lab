@@ -64,7 +64,7 @@ export function computeTeam(ids, isPreset){
   var cons = avg(effs.map(function(e){ return e.cons; }));
   var maxAim = Math.max.apply(null, effs.map(function(e){ return e.aim; }));
 
-  var firepower = clamp(aim * .55 + maxAim * .25 + clutch * .20, 0, 99);
+  var firepower = clamp(aim * .50 + maxAim * .30 + clutch * .20, 0, 99);
   var utility = clamp(util, 0, 99);
   var iglIdx = 0;
   var iglEff = effs[iglIdx];
